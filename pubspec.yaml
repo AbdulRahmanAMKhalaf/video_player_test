@@ -35,8 +35,14 @@ dependencies:
   # Use with the CupertinoIcons class for iOS style icons.
   cupertino_icons: ^1.0.8
   video_player: ^2.10.1
-  video_player_pip: ^0.0.10
+  video_player_pip:
+    path: D:/github/video_player_pip
+  shared_preferences: ^2.5.4
 
+# This section MUST be at the top level (no spaces at the start)
+dependency_overrides:
+  video_player:
+    path: D:/github/video_player_pip/packages/video_player/video_player
 dev_dependencies:
   flutter_test:
     sdk: flutter
